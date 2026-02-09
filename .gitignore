@@ -1,0 +1,42 @@
+# Environment
+.env
+.env.local
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose.override.yml
+
+# App data
+uploads/
+*.log
+logs/
+
+# Frontend (if built locally)
+frontend/node_modules/
+frontend/dist/
+frontend/.next/

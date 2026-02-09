@@ -1,0 +1,34 @@
+{
+  "users": [
+    {
+      "username": "alice.admin",
+      "password": "admin123",
+      "full_name": "Alice Johnson",
+      "email": "alice@aurorahealth.com",
+      "role": "manager",
+      "company_id": "aurora_health",
+      "company_name": "Aurora Health",
+      "is_admin": true
+    },
+    {
+      "username": "bob.engineer",
+      "password": "engineer123",
+      "full_name": "Bob Smith",
+      "email": "bob@aurorahealth.com",
+      "role": "intern",
+      "company_id": "aurora_health",
+      "company_name": "Aurora Health",
+      "is_admin": false
+    },
+    {
+      "username": "carol.vp",
+      "password": "vp123",
+      "full_name": "Carol Davis",
+      "email": "carol@meridianfinancial.com",
+      "role": "vp",
+      "company_id": "meridian_financial",
+      "company_name": "Meridian Financial",
+      "is_admin": false
+    }
+  ]
+}
